@@ -91,6 +91,7 @@ Item {
                         anchors.margins: 8
                         model: root.posts
                         spacing: 8
+                        onCountChanged: positionViewAtBeginning()
 
                         delegate: Rectangle {
                             width: postList.width
@@ -252,7 +253,7 @@ Item {
                         clip: true
 
                         ColumnLayout {
-                            anchors { left: parent.left; right: parent.right; top: parent.top }
+                            anchors { left: parent.left; right: parent.right; top: parent.top; bottom: parent.bottom }
                             anchors.margins: 10
                             spacing: 8
 
