@@ -1,0 +1,11 @@
+class Forum
+{
+    SLOT(void publishPost(QString topic, QString content))
+    SLOT(void subscribeTopic(QString topic))
+    SLOT(void unsubscribeTopic(QString topic))
+
+    PROP(QVariantList posts READONLY)
+    PROP(QStringList subscribedTopics READONLY)
+    PROP(QString identity READONLY)
+    PROP(QString status="Connecting..." READONLY)
+}
