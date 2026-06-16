@@ -6,6 +6,7 @@ class Forum
 
     PROP(QVariantList posts READONLY)
     PROP(QStringList subscribedTopics READONLY)
+    PROP(QString forumName="Logos Forum" READONLY)
     PROP(QString identity READONLY)
     PROP(QString status="Connecting..." READONLY)
 }

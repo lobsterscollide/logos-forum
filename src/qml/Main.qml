@@ -10,6 +10,7 @@ Item {
 
     readonly property var posts:            backend ? backend.posts            : []
     readonly property var subscribedTopics: backend ? backend.subscribedTopics : []
+    readonly property string forumName:     backend ? backend.forumName        : "Logos Forum"
     readonly property string identity:      backend ? backend.identity         : ""
     readonly property string status:        backend ? backend.status           : ""
 
@@ -49,7 +50,7 @@ Item {
                 spacing: 8
 
                 Text {
-                    text: "Logos Forum"
+                    text: root.forumName
                     font.pixelSize: 18
                     font.bold: true
                     color: root.textPri
