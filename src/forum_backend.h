@@ -9,9 +9,9 @@ class ForumBackend : public ForumSimpleSource,
 public:
     ForumBackend();
 
-    void publishPost(const QString &topic, const QString &content) override;
-    void subscribeTopic(const QString &topic) override;
-    void unsubscribeTopic(const QString &topic) override;
+    void publishPost(QString topic, QString content) override;
+    void subscribeTopic(QString topic) override;
+    void unsubscribeTopic(QString topic) override;
 
 private:
     void appendPost(const QString &forum, const QString &topic,

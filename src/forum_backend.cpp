@@ -13,7 +13,7 @@ ForumBackend::ForumBackend()
     setForumName(QStringLiteral("Logos Forum"));
 }
 
-void ForumBackend::publishPost(const QString &topic, const QString &content)
+void ForumBackend::publishPost(QString topic, QString content)
 {
     // TODO (wired): modules().forum_app.publishPost(forumName(), topic, content)
     //
@@ -23,7 +23,7 @@ void ForumBackend::publishPost(const QString &topic, const QString &content)
     appendPost(forumName(), topic, content, identity());
 }
 
-void ForumBackend::subscribeTopic(const QString &topic)
+void ForumBackend::subscribeTopic(QString topic)
 {
     if (subscribedTopics().contains(topic))
         return;
@@ -34,7 +34,7 @@ void ForumBackend::subscribeTopic(const QString &topic)
     setStatus(QStringLiteral("Subscribed to %1").arg(topic));
 }
 
-void ForumBackend::unsubscribeTopic(const QString &topic)
+void ForumBackend::unsubscribeTopic(QString topic)
 {
     QStringList topics = subscribedTopics();
     topics.removeAll(topic);
